@@ -22,8 +22,9 @@
 <body>
 <main>
 <h1>Deepforge Privacy Policy</h1>
-<p class="date">Effective 5 December 2026 (added: short ad breaks). Earlier versions: 24 November 2026 (privacy rights
-for players in US states, and the "Don't sell or share my data" choice), 4 November 2026.</p>
+<p class="date">Effective 11 December 2026 (added: age signals from Google Play). Earlier versions: 5 December 2026
+(short ad breaks), 24 November 2026 (privacy rights for players in US states, and the "Don't sell or share my data"
+choice), 4 November 2026.</p>
 
 <p class="summary"><strong>In short:</strong> your game progress is saved on your own device and, if you sign in to
 <strong>Google Play Games</strong>, also in your Google account (cloud save). We (the developer) don't run any servers
@@ -33,7 +34,9 @@ through <strong>Google Play</strong> and counts how the game is played with <str
 Firebase</strong>, without your name or email. Google collects some data for those, as described below. In the EU, the
 EEA, the UK and Switzerland the game asks for your consent first, and you can change your choice at any time. In US
 states with privacy laws you can opt out of the "sale" or "sharing" of your data for ads (see
-<a href="#us">Your privacy rights in US states</a>).</p>
+<a href="#us">Your privacy rights in US states</a>). Where the law asks for it (from January 2027 in California and
+Brazil), the game checks your age range with Google Play, only to make ads safer for players under 18 (see
+<a href="#age">Age signals</a>).</p>
 
 <h2>Who we are</h2>
 <p>Deepforge is a mobile game made by an individual developer in Sweden, publishing as "Mkongel" on Google Play
@@ -96,7 +99,8 @@ see ads, but they are not personalised. <strong>In US states with privacy laws</
 share my data" under the same <strong>Privacy options</strong> (see <a href="#us">US states</a>). Everywhere you can also
 limit personalised ads in your phone's settings (for Android: Settings → Google → Ads, where you can also delete your
 advertising ID).</p>
-<p>Ads in Deepforge are set to suit players aged 13 and up.</p>
+<p>Ads in Deepforge are set to suit players aged 13 and up, and are stricter for players Google Play says are under
+18 (see <a href="#age">Age signals</a>).</p>
 
 <h2>Play statistics (Google Analytics for Firebase)</h2>
 <p>To see how the game is played and where it needs to get better, the game sends usage events to
@@ -113,6 +117,20 @@ personalise ads.</p>
 <p><strong>Your consent.</strong> In the EU, the EEA, the UK and Switzerland the statistics are covered by the same
 consent form as the ads: without your consent, nothing is stored on your device for them and Google receives only
 limited, cookieless signals. You can change your choice under <strong>Privacy options</strong> in the info screen.</p>
+
+<h2 id="age">Age signals (Google Play)</h2>
+<p>Some laws ask apps to check a player's age range through the app store. From game version 0.5.2, where Google Play
+says this is required (from January 2027: California and Brazil), the game asks Google Play for your age range each
+time it starts. Google Play decides what it shares, and how it knows your age is between you and Google (see Google
+Play's help on age verification and supervised accounts). Elsewhere the game doesn't ask.</p>
+<p>The game uses the age range <strong>only to protect younger players</strong>, as those laws require. If Google Play
+says you are under 18, ads are <strong>not personalised</strong>, Google AdMob is told to treat you as under the age of
+consent (and, under 13, as a child), ads are limited to content suitable for your age, and Google Analytics for
+Firebase is told not to use your data for ads. To do this when there is no network, the game keeps only the resulting
+age group ("under 13", "13 to 17", "adult" or "unknown") in its private storage on your device, apart from your game
+progress. Your age and age range are <strong>never sent</strong> to us, to AdMob, to Firebase, to the cloud save or to
+anyone else, and they are never used for advertising, statistics or profiling. If you share no age range, or don't
+verify your age, the game works as for everyone else.</p>
 
 <h2>Purchases (Google Play)</h2>
 <p>The game is free to play and offers optional in‑app purchases (such as gems, packs and a weekly pass). Payments are
@@ -135,12 +153,15 @@ when the test no longer needs it. Feedback you send us (for example by email) is
 <p>Ads use your device's data for personalised ads, and store or read information on your device, only with your
 consent where the law requires it (EU, EEA, UK, Switzerland); you can withdraw it at any time as described above. Play
 statistics are processed for our legitimate interest in understanding and improving the game, and in those regions
-only to the extent your consent choice allows. Purchase information is processed to deliver what you bought and to meet our accounting duties. Cloud save is
+only to the extent your consent choice allows. Age signals are used to meet the legal duties that ask for them (see
+<a href="#age">Age signals</a>). Purchase information is processed to deliver what you bought and to meet our accounting duties. Cloud save is
 processed to provide the feature you chose by signing in to Google Play Games. Tester email addresses
 and feedback are processed because you chose to join the test or write to us.</p>
 
 <h2>Children</h2>
-<p>Deepforge is not directed at children under 13, and we do not knowingly collect data from children.</p>
+<p>Deepforge is not directed at children under 13, and we do not knowingly collect data from children. If Google
+Play tells the game that a player is under 13, ads are handled as for a child: not personalised and rated for general
+audiences (see <a href="#age">Age signals</a>).</p>
 
 <h2>How long data is kept</h2>
 <p>Game progress stays on your device until you delete it, and the cloud copy stays in your Google account until you
@@ -194,7 +215,9 @@ rather than by us (see the sections above); for that data you can also use your
 <p><strong>Appeals.</strong> If we decline your request, you can appeal by replying to our answer with "Appeal" in the
 subject. We answer an appeal within 45 days and explain our decision. If you are not satisfied, you can contact your
 state's Attorney General.</p>
-<p><strong>Players under 16.</strong> We don't knowingly sell or share the personal information of players under 16.</p>
+<p><strong>Players under 16.</strong> We don't knowingly sell or share the personal information of players under 16.
+From game version 0.5.2, when Google Play tells the game that a player in California is under 18, the game turns off
+personalised ads for them (see <a href="#age">Age signals</a>).</p>
 
 <h2 id="contact">Contact</h2>
 <p>Email: <a href="mailto:info.deepforge@gmail.com">info.deepforge@gmail.com</a></p>
